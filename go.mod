@@ -1,6 +1,6 @@
 module github.com/yorukot/superfile
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/adrg/xdg v0.5.3
@@ -20,8 +20,8 @@ require (
 	github.com/shirou/gopsutil/v4 v4.25.3
 	github.com/stretchr/testify v1.10.0
 	github.com/urfave/cli/v3 v3.3.8
-	golang.org/x/image v0.27.0
-	golang.org/x/mod v0.24.0
+	golang.org/x/image v0.41.0
+	golang.org/x/mod v0.35.0
 	golift.io/xtractr v0.2.2
 )
 
@@ -74,7 +74,7 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rwcarlsen/goexif v0.0.0-20190401172101-9e8deecbddbd
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
-	golang.org/x/sync v0.14.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
 	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.25.0
+	golang.org/x/text v0.37.0
 )
